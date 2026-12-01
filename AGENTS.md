@@ -82,7 +82,7 @@ People and knowledge pages have the same shape: `people/<slug>/<slug>.md` and `k
 - Reusable know-how from a conversation goes into the matching `knowledge/` page, linked from the note.
 - `log.md` lines always follow its header format, `- YYYY-MM-DD | skill | source | files touched` (`manual` when no skill was used), so skills can search it for what was already saved. Imported chats add `(chat_id <id>, updated <date>)` to the source.
 - Keep notes short. Ask: would this help the owner in three months, or bury the point?
-- When the owner corrects how something was done (how you filed, wrote or answered), put it in `preferences.md` so they only have to say it once, and tell them in one line. If it refines a rule that is already there, change that line instead of adding another; add a new line only for something new.
+- When the owner corrects how something was done (how you filed, wrote or answered), propose a line for `preferences.md` so they only have to say it once: show the exact wording, and which existing line it replaces if it refines one, and write it only after their yes.
 
 ## Privacy
 - This repo is private and stays private. Never make it public or share it without the owner asking.
